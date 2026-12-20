@@ -1,0 +1,7 @@
+{
+  "name": "cat-check-b",
+  "elements": [
+    {"path": "M3 13L3 3L9 6Q12 5 15 6L21 3V13C21 18 17 21 12 21S3 18 3 13Z"},
+    {"icon": "check", "translate": [6, 7.5], "scale": 0.5}
+  ]
+}

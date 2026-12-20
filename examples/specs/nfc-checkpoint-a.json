@@ -1,0 +1,9 @@
+{
+  "name": "nfc-checkpoint-a",
+  "credit": true,
+  "elements": [
+    {"path": "M20 10C20 15 12 22 12 22S4 15 4 10A8 8 0 0 1 20 10Z"},
+    {"arc": {"cx": 7, "cy": 10, "r": 3, "start": -30, "end": 30}},
+    {"arc": {"cx": 7, "cy": 10, "r": 7, "start": -30, "end": 30}}
+  ]
+}

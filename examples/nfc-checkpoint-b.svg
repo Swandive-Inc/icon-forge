@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>nfc-checkpoint-b</title>
+  <!-- Includes Lucide geometry (ISC). See LUCIDE-LICENSE.txt for attribution and Feather MIT terms. -->
+  <path d="M3.19615242271 8A6 6 0 0 1 3.19615242271 14" />
+  <path d="M6.66025403784 6A10 10 0 0 1 6.66025403784 16" />
+  <path d="M9.46812862005 2.96992989109A14 14 0 0 1 11.155696691 15.7882820066" />
+  <g transform="translate(12 12) scale(0.5)" stroke-width="4">
+    <path d="M20 6 9 17l-5-5" />
+  </g>
+</svg>

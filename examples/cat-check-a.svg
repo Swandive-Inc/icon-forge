@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>cat-check-a</title>
+  <!-- Includes Lucide geometry (ISC). See LUCIDE-LICENSE.txt for attribution and Feather MIT terms. -->
+  <path d="M12 21C6 21 3 17 3 13Q3 11 4 9L3 3Q6 3 9 6Q12 5 15 6Q18 3 21 3L20 9Q21 11 21 12" />
+  <line x1="8" y1="12" x2="8" y2="13" />
+  <line x1="15" y1="12" x2="15" y2="13" />
+  <g transform="translate(14 14) scale(0.4)" stroke-width="5">
+    <path d="M20 6 9 17l-5-5" />
+  </g>
+</svg>

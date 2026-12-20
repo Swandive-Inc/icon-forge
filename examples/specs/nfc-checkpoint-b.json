@@ -1,0 +1,9 @@
+{
+  "name": "nfc-checkpoint-b",
+  "elements": [
+    {"arc": {"cx": -2, "cy": 11, "r": 6, "start": -30, "end": 30}},
+    {"arc": {"cx": -2, "cy": 11, "r": 10, "start": -30, "end": 30}},
+    {"arc": {"cx": -2, "cy": 11, "r": 14, "start": -35, "end": 20}},
+    {"icon": "check", "scale": 0.5, "translate": [12, 12]}
+  ]
+}

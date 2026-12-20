@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>social-preview-icon</title>
+  <!-- Includes Lucide geometry (ISC). See LUCIDE-LICENSE.txt for attribution and Feather MIT terms. -->
+  <g transform="translate(7.44 1.6) scale(0.38)" stroke-width="3.55263157895">
+    <path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" />
+  </g>
+  <line x1="4" y1="6.5" x2="5.5" y2="8" />
+  <line x1="20" y1="6.5" x2="18.5" y2="8" />
+  <path d="M3 13H21C21 15.5 18.5 17 15 17H14Q14 20 18 21H6Q10 20 10 17H5Q3 17 3 15Z" />
+  <line x1="7" y1="13" x2="7" y2="17" />
+</svg>
